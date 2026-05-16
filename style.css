@@ -1,0 +1,50 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body {
+  margin: 0;
+  background: black;
+  font-family: Arial;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#countdown {
+  font-size: 100px;
+  color: white;
+}
+
+#messageText {
+  color: white;
+  display: none;
+  font-size: 40px;
+  margin: 40px;
+}
+
+#openBtn {
+  display: none;
+  font-size: 20px;
+  padding: 15px 30px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+}
+#flowerFrame {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  border: none;
+
+  display: none;
+}
